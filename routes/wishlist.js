@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const Listing = require("../models/listing");
 const User = require("../models/user");
-const { isLoggedin } = require("../middleware");
+const { isLoggedin } = require("../utils/middleware");
 
 router.post("/wishlist/:id/toggle", isLoggedin, async (req, res) => {
   const { id } = req.params;

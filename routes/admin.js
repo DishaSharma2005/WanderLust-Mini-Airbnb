@@ -4,7 +4,7 @@ const Listing = require("../models/listing");
 const Review = require("../models/review");
 const User = require("../models/user");
 const Booking = require("../models/booking");
-const { isAdmin, isLoggedin } = require("../middleware");
+const { isAdmin, isLoggedin } = require("../utils/middleware");
 
 router.get("/dashboard", isLoggedin, isAdmin, async (req, res) => {
   const [listings, reviews, users, bookings, bookingCount] = await Promise.all([

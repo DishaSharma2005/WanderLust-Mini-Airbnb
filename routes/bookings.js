@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router({ mergeParams: true });
 const Listing = require("../models/listing");
-const { isLoggedin } = require("../middleware");
+const { isLoggedin } = require("../utils/middleware");
 const Booking = require("../models/booking");
 const { nightsBetween, priceBreakdown } = require("../utils/pricing");
 

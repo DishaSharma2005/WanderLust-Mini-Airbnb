@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const passport = require("passport");
 const User = require("../models/user");
-const {saveRedirectUrl}=require("../middleware.js");
+const {saveRedirectUrl}=require("../utils/middleware.js");
 const wrapAsync=require("../utils/wrapAsync.js");
 const userControllers=require("../controllers/user.js");
 

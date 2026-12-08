@@ -5,7 +5,7 @@ const ExpressError=require("../utils/ExpressErrors.js");
 const {reviewSchema}=require("../schema.js");
 const Review =require("../models/review.js");
 const Listing =require("../models/listing.js");
-const  {isLoggedin,isReviewAuthor}=require("../middleware.js");
+const  {isLoggedin,isReviewAuthor}=require("../utils/middleware.js");
 const reviewController=require("../controllers/review.js");
 
 

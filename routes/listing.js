@@ -5,7 +5,7 @@ const ExpressError=require("../utils/ExpressErrors.js");
 const {listingSchema}=require("../schema.js");
 const Listing =require("../models/listing.js");
 const Review =require("../models/review.js");
-const {isLoggedin,isOwner}=require("../middleware.js");
+const {isLoggedin,isOwner}=require("../utils/middleware.js");
 const listingController=require("../controllers/listing.js");
 const {storage}=require("../cloudConfig.js");
 
